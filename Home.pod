@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-9">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vincord Schools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#MANAGEMENT">management regards</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#students">Students</a></li>
+        <li><a href="#results">Results</a></li>
+      </ul><button class="menu-toggle">Toggle Menu</button>
+		</nav>
+	</header>
+	
+	<script>
+		const menuToggle = document.querySelector('.menu-toggle');
+		const navigation = document.querySelector('nav ul');
+		
+		menuToggle.addEventListener('click', () => {
+			navigation.classList.toggle('active');
+		});
+	</script>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <h1><b>Welcome to Vincord Schools</h1>
+      <p>
+
+Welcome to Vincord schools, a premier educational institution dedicated to providing students with a comprehensive and well-rounded education. Our mission is to foster a love of learning, creativity, and critical thinking, and to prepare our students for success in an ever-changing world.
+
+At Vincord schools, we offer a wide range of academic programs, extracurricular activities, and resources to support our students intellectual, personal, and professional growth. Our experienced and dedicated faculty are committed to providing a supportive and inclusive learning environment that encourages students to explore their passions and interests.
+
+Whether youre a prospective student, a current student, or a member of our alumni community, we invite you to explore our website and learn more about the Vincord schools experience. Discover our academic programs, meet our faculty and staff, and learn about our admissions process. We look forward to welcoming you to our community</b></p>
+      <button>Learn More</button>
+      <html>
+<body>
+	<a href="page1.html" onclick="window.open('page2.html', '_blank')">Click me!</a>
+	<script>
+		document.addEventListener('click', function(evt){
+			if(evt.target.tagName === 'A'){
+				window.open(evt.target.href, '_blank');
+			}
+		});
+	</script>
+</body>
+</html>
+    </section>
+    <section>
+    <h2>Management regards</h2>
+       <p><div class="owner-info">
+  <h2>Founder & Owner</h2>
+<img src="founder.jpg" style="width: 200px; height: auto;">
+         <b><p><h3>Mrs Nwagu Amaka</p></h3>
+  <p>Founder and owner of Vincord schools, dedicated to providing quality education.</p>
+</div></b>
+      <p><b>_Management Team_
+        <p><b>We are proud to have a dedicated and experienced management team that guides and supports our college community.
+</b></p>
+        <p>Principals</p>
+        <p>Welcome to Vincord schools! As the Principal, I am committed to ensuring that our students receive a world-class education that prepares them for success. Our talented faculty and staff are dedicated to providing a supportive and inclusive learning environment.
+
+          <p>_Department Heads_</p>
+
+          <p>We have a team of experienced department heads who lead our various academic departments. They are responsible for curriculum development, faculty management, and student mentorship.</p>
+
+          <p>Administrative Staff_</p>
+
+          <p>Our administrative staff are dedicated professionals who provide essential support services to our students, faculty, and staff. They are responsible for admissions, finance, student affairs, and facilities management.</p>
+    </section>
+    <section id="about">
+      <h2>About Us</h2>
+      <p><b>Our school was founded in 2001 with a vision to provide quality education.</p>
+      <p>Our mission is to foster a love of learning and prepare students for success.</p></b>
